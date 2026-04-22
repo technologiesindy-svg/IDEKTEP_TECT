@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>IDektep Task Dashboard</title>
+<link rel="icon" type="image/jpeg" href="data:image/jpeg;base64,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"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,600&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+  :root{
+    --ig-purple-1:#833AB4;
+    --ig-purple-2:#5B2C91;
+    --ig-pink:#E1306C;
+    --ig-orange:#F77737;
+    --ig-yellow:#FCAF45;
+    --lilac:#C5A3E8;
+    --lilac-soft:#EDE3F7;
+    --bg:#FBF8FE;
+    --surface:#FFFFFF;
+    --ink:#2A1B3D;
+    --ink-soft:#6B5B7E;
+    --line:#EADFF5;
+    --success:#22A06B;
+    --danger:#E53E6B;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{
+    background:var(--bg);color:var(--ink);
+    font-family:'Plus Jakarta Sans','IBM Plex Sans Thai Looped',system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.6;
+  }
+  body{min-height:100vh;background:
+    radial-gradient(1200px 600px at -10% -10%, rgba(131,58,180,0.12), transparent 60%),
+    radial-gradient(900px 500px at 110% 10%, rgba(225,48,108,0.08), transparent 55%),
+    var(--bg);
+  }
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+  input,select,textarea{font-family:inherit;color:inherit}
+
+  /* --- Layout --- */
+  .app{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+  .sidebar{
+    background:linear-gradient(180deg,var(--ig-purple-2) 0%,var(--ig-purple-1) 100%);
+    color:#fff;padding:28px 20px;position:sticky;top:0;height:100vh;
+    display:flex;flex-direction:column;gap:28px;overflow-y:auto;
+  }
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand-logo{
+    width:48px;height:48px;border-radius:50%;
+    background:#fff;padding:2px;
+    box-shadow:0 8px 24px rgba(0,0,0,0.35),0 0 0 2px rgba(255,255,255,0.4);
+    flex-shrink:0;overflow:hidden;
+  }
+  .brand-logo img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+  .brand h1{font-family:'Fraunces','Bai Jamjuree',serif;font-weight:600;font-size:20px;letter-spacing:-0.3px}
+  .brand p{font-size:11px;opacity:0.75;letter-spacing:1.5px;text-transform:uppercase;margin-top:2px}
+
+  .nav{display:flex;flex-direction:column;gap:4px}
+  .nav-title{font-size:10px;letter-spacing:2px;text-transform:uppercase;opacity:0.6;margin:6px 10px 10px}
+  .nav-item{
+    display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:12px;
+    color:rgba(255,255,255,0.88);font-weight:500;font-size:15px;transition:all .2s;text-align:left;width:100%;
+  }
+  .nav-item:hover{background:rgba(255,255,255,0.08)}
+  .nav-item.active{background:rgba(255,255,255,0.18);color:#fff;font-weight:600}
+  .nav-item svg{width:18px;height:18px;stroke-width:2}
+
+  .sidebar-foot{margin-top:auto;font-size:12px;opacity:0.75;line-height:1.5}
+  .sidebar-foot b{color:#FCAF45;font-weight:700}
+
+  /* --- Main --- */
+  .main{padding:32px 40px 60px;max-width:1400px;width:100%}
+  .topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;gap:20px;flex-wrap:wrap}
+  .page-title{font-family:'Fraunces','Bai Jamjuree',serif;font-size:32px;font-weight:700;letter-spacing:-0.5px;color:var(--ink);line-height:1.25}
+  .page-title em{font-style:italic;background:linear-gradient(135deg,var(--ig-purple-1),var(--ig-pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .page-sub{color:var(--ink-soft);font-size:14.5px;margin-top:4px;line-height:1.5}
+
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:12px;font-weight:600;font-size:14.5px;
+    transition:all .2s;white-space:nowrap;
+  }
+  .btn-primary{
+    background:linear-gradient(135deg,var(--ig-purple-1),var(--ig-pink));
+    color:#fff;box-shadow:0 8px 20px rgba(131,58,180,0.3);
+  }
+  .btn-primary:hover{transform:translateY(-1px);box-shadow:0 12px 28px rgba(131,58,180,0.4)}
+  .btn-ghost{background:var(--surface);border:1px solid var(--line);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--ig-purple-1);color:var(--ig-purple-1)}
+  .btn-danger{background:#FDE9EF;color:var(--danger)}
+  .btn-danger:hover{background:var(--danger);color:#fff}
+  .btn-sm{padding:6px 12px;font-size:13px;border-radius:8px}
+
+  /* --- Cards --- */
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px;
+    box-shadow:0 1px 2px rgba(42,27,61,0.04);
+  }
+  .card-title{font-family:'Fraunces','Bai Jamjuree',serif;font-size:19px;font-weight:700;margin-bottom:4px;line-height:1.3}
+  .card-sub{color:var(--ink-soft);font-size:13.5px;margin-bottom:18px;line-height:1.5}
+
+  /* --- Dashboard stats --- */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px}
+  .stat{position:relative;overflow:hidden;padding:22px;border-radius:20px;background:var(--surface);border:1px solid var(--line)}
+  .stat::before{
+    content:'';position:absolute;top:-30px;right:-30px;width:120px;height:120px;border-radius:50%;
+    background:linear-gradient(135deg,var(--ig-purple-1),var(--ig-pink));opacity:0.08;
+  }
+  .stat-label{font-size:13px;color:var(--ink-soft);letter-spacing:0;font-weight:600}
+  .stat-value{font-family:'Fraunces','Bai Jamjuree',serif;font-size:38px;font-weight:600;margin-top:8px;letter-spacing:-0.5px}
+  .stat-meta{font-size:12px;color:var(--ink-soft);margin-top:4px}
+  .stat.accent-1::before{background:linear-gradient(135deg,#833AB4,#C5A3E8)}
+  .stat.accent-2::before{background:linear-gradient(135deg,#FCAF45,#F77737)}
+  .stat.accent-3::before{background:linear-gradient(135deg,#22A06B,#6EE7B7)}
+  .stat.accent-4::before{background:linear-gradient(135deg,#E1306C,#F77737)}
+  .stat-icon{
+    position:absolute;top:18px;right:18px;width:36px;height:36px;border-radius:12px;
+    display:grid;place-items:center;color:#fff;font-size:18px;
+  }
+  .stat.accent-1 .stat-icon{background:linear-gradient(135deg,#833AB4,#5B2C91)}
+  .stat.accent-2 .stat-icon{background:linear-gradient(135deg,#FCAF45,#F77737)}
+  .stat.accent-3 .stat-icon{background:linear-gradient(135deg,#22A06B,#15803D)}
+  .stat.accent-4 .stat-icon{background:linear-gradient(135deg,#E1306C,#BE185D)}
+
+  /* --- Charts grid --- */
+  .charts{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;margin-bottom:24px}
+  .chart-wrap{height:300px;position:relative}
+
+  /* --- Teams section --- */
+  .teams-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+  .team-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;
+    position:relative;transition:all .25s;
+  }
+  .team-card:hover{border-color:var(--ig-purple-1);transform:translateY(-2px);box-shadow:0 14px 30px rgba(131,58,180,0.1)}
+  .team-head{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+  .team-avatar{
+    width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#fff;font-family:'Fraunces','Bai Jamjuree',serif;font-weight:700;font-size:18px;
+    background:linear-gradient(135deg,var(--ig-purple-1),var(--ig-pink));
+  }
+  .team-name{font-family:'Fraunces','Bai Jamjuree',serif;font-weight:700;font-size:17px;line-height:1.3}
+  .team-meta{font-size:13px;color:var(--ink-soft);line-height:1.4}
+  .team-stats{display:flex;gap:14px;padding-top:14px;border-top:1px dashed var(--line);margin-top:14px}
+  .team-stat{flex:1}
+  .team-stat b{display:block;font-family:'Fraunces','Bai Jamjuree',serif;font-size:20px;font-weight:700;color:var(--ig-purple-1)}
+  .team-stat span{font-size:12px;color:var(--ink-soft);letter-spacing:0;font-weight:500}
+  .team-delete{
+    position:absolute;top:14px;right:14px;width:30px;height:30px;border-radius:10px;
+    display:grid;place-items:center;color:var(--ink-soft);opacity:0;transition:all .2s;
+  }
+  .team-card:hover .team-delete{opacity:1}
+  .team-delete:hover{background:#FDE9EF;color:var(--danger)}
+
+  /* --- Tasks --- */
+  .task-filters{display:flex;gap:10px;margin-bottom:18px;flex-wrap:wrap;align-items:center}
+  .chip{
+    padding:7px 14px;border-radius:99px;background:var(--surface);border:1px solid var(--line);
+    font-size:13px;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+  }
+  .chip:hover{border-color:var(--ig-purple-1);color:var(--ig-purple-1)}
+  .chip.active{background:var(--ig-purple-1);color:#fff;border-color:var(--ig-purple-1)}
+
+  .task-list{display:flex;flex-direction:column;gap:10px}
+  .task{
+    background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px;
+    display:grid;grid-template-columns:auto 1fr auto auto auto auto auto;gap:16px;align-items:center;transition:all .2s;
+    border-left:4px solid var(--lilac);
+  }
+  .task:hover{box-shadow:0 8px 20px rgba(131,58,180,0.08);border-color:var(--line)}
+  .task.priority-high{border-left-color:var(--danger)}
+  .task.priority-medium{border-left-color:var(--ig-orange)}
+  .task.priority-low{border-left-color:var(--success)}
+  .task.done{opacity:0.55}
+  .task.done .task-title{text-decoration:line-through}
+
+  .task-check{
+    width:22px;height:22px;border:2px solid var(--line);border-radius:8px;display:grid;place-items:center;transition:all .2s;flex-shrink:0;
+  }
+  .task-check:hover{border-color:var(--ig-purple-1)}
+  .task-check.checked{background:linear-gradient(135deg,var(--ig-purple-1),var(--ig-pink));border-color:transparent}
+  .task-check svg{width:14px;height:14px;color:#fff;opacity:0;transition:opacity .2s}
+  .task-check.checked svg{opacity:1}
+
+  .task-body{min-width:0}
+  .task-title{font-weight:600;font-size:15.5px;margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.4}
+  .task-desc{font-size:13px;color:var(--ink-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:6px;line-height:1.4}
+  .task-people{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink-soft);flex-wrap:wrap}
+  .person-pill{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:99px;background:var(--lilac-soft);color:var(--ig-purple-2);font-weight:600;font-size:12px}
+  .person-pill.assigner{background:#FFF3E0;color:#C2410C}
+  .person-pill svg{width:11px;height:11px}
+  .person-arrow{color:var(--ig-purple-1);font-weight:700;font-size:13px;line-height:1}
+
+  .badge{
+    padding:4px 10px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:0;
+    display:inline-flex;align-items:center;gap:5px;white-space:nowrap;
+  }
+  .badge-team{background:var(--lilac-soft);color:var(--ig-purple-2)}
+  .badge-priority-high{background:#FDE9EF;color:var(--danger)}
+  .badge-priority-medium{background:#FFF3E0;color:#C2410C}
+  .badge-priority-low{background:#E7F7EF;color:var(--success)}
+
+  .task-date{font-size:12.5px;color:var(--ink-soft);white-space:nowrap;font-weight:500}
+  .task-date.overdue{color:var(--danger);font-weight:700}
+  .task-date.soon{color:#C2410C;font-weight:600}
+
+  .task-del{
+    width:32px;height:32px;border-radius:10px;display:grid;place-items:center;color:var(--ink-soft);
+    transition:all .2s;
+  }
+  .task-del:hover{background:#FDE9EF;color:var(--danger)}
+
+  .empty{
+    text-align:center;padding:60px 20px;color:var(--ink-soft);
+  }
+  .empty h3{font-family:'Fraunces','Bai Jamjuree',serif;font-size:22px;font-weight:700;color:var(--ink);margin-bottom:6px;line-height:1.3}
+  .empty p{font-size:14px}
+
+  /* --- Modal --- */
+  .modal-backdrop{
+    position:fixed;inset:0;background:rgba(42,27,61,0.55);backdrop-filter:blur(8px);
+    display:none;align-items:center;justify-content:center;z-index:100;padding:20px;
+    animation:fadeIn .2s;
+  }
+  .modal-backdrop.open{display:flex}
+  .modal{
+    background:var(--surface);border-radius:22px;padding:28px;width:100%;max-width:480px;
+    box-shadow:0 30px 60px rgba(42,27,61,0.3);animation:slideUp .3s;
+  }
+  .modal h2{font-family:'Fraunces','Bai Jamjuree',serif;font-weight:700;font-size:24px;margin-bottom:6px;line-height:1.3}
+  .modal p.sub{color:var(--ink-soft);font-size:13.5px;margin-bottom:20px;line-height:1.5}
+  .form-row{margin-bottom:14px}
+  .form-row label{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:6px;letter-spacing:0}
+  .form-row input,.form-row select,.form-row textarea{
+    width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-size:14.5px;background:var(--bg);transition:all .2s;line-height:1.5;
+  }
+  .form-row input:focus,.form-row select:focus,.form-row textarea:focus{
+    outline:none;border-color:var(--ig-purple-1);background:#fff;box-shadow:0 0 0 4px rgba(131,58,180,0.08);
+  }
+  .form-row textarea{resize:vertical;min-height:70px}
+  .form-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .priority-picker{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .priority-opt{
+    padding:10px;border:1.5px solid var(--line);border-radius:12px;text-align:center;font-size:14px;font-weight:600;cursor:pointer;transition:all .2s;
+  }
+  .priority-opt:hover{border-color:var(--ig-purple-1)}
+  .priority-opt.selected[data-p="high"]{background:#FDE9EF;border-color:var(--danger);color:var(--danger)}
+  .priority-opt.selected[data-p="medium"]{background:#FFF3E0;border-color:var(--ig-orange);color:#C2410C}
+  .priority-opt.selected[data-p="low"]{background:#E7F7EF;border-color:var(--success);color:var(--success)}
+  .modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:22px}
+
+  /* --- Toast --- */
+  .toast-host{position:fixed;bottom:24px;right:24px;display:flex;flex-direction:column;gap:10px;z-index:200}
+  .toast{
+    background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-size:13.5px;font-weight:500;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);animation:slideIn .3s;max-width:320px;line-height:1.5;
+  }
+  .toast.success{background:linear-gradient(135deg,var(--ig-purple-1),var(--ig-pink))}
+  .toast.error{background:var(--danger)}
+
+  /* --- Firebase status --- */
+  .fb-status{
+    display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:99px;
+    font-size:11px;font-weight:600;background:rgba(255,255,255,0.15);color:#fff;
+  }
+  .fb-dot{width:7px;height:7px;border-radius:50%;background:#FCAF45;box-shadow:0 0 8px #FCAF45}
+  .fb-dot.online{background:#6EE7B7;box-shadow:0 0 8px #6EE7B7}
+
+  /* --- Page views --- */
+  .view{display:none}
+  .view.active{display:block;animation:fadeIn .3s}
+
+  /* --- Animations --- */
+  @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+  @keyframes slideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes slideIn{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:translateX(0)}}
+
+  @media (max-width:980px){
+    .app{grid-template-columns:1fr}
+    .sidebar{position:static;height:auto;flex-direction:row;gap:16px;align-items:center;flex-wrap:wrap;padding:18px}
+    .sidebar .nav{flex-direction:row;flex-wrap:wrap}
+    .sidebar-foot{display:none}
+    .main{padding:24px 20px 60px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .charts{grid-template-columns:1fr}
+    .task{grid-template-columns:auto 1fr auto auto;gap:10px}
+    .task .badge-team,.task .task-date{display:none}
+    .task-people{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="app">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo"><img src="data:image/jpeg;base64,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" alt="IDektep Logo"/></div>
+      <div>
+        <h1>IDektep</h1>
+        <p>Task Studio</p>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <div class="nav-title">Workspace</div>
+      <button class="nav-item active" data-view="dashboard">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="7" height="9" rx="2"/><rect x="14" y="3" width="7" height="5" rx="2"/><rect x="14" y="12" width="7" height="9" rx="2"/><rect x="3" y="16" width="7" height="5" rx="2"/></svg>
+        Dashboard
+      </button>
+      <button class="nav-item" data-view="tasks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 10l2 2 4-4"/></svg>
+        งานทั้งหมด
+      </button>
+      <button class="nav-item" data-view="teams">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 20c0-3 2.5-5 6-5s6 2 6 5M15 20c0-2 1.5-4 4-4s3 2 3 4"/></svg>
+        ทีมงาน
+      </button>
+    </nav>
+
+    <div class="sidebar-foot">
+      <div class="fb-status"><span class="fb-dot" id="fbDot"></span><span id="fbLabel">กำลังเชื่อมต่อ...</span></div>
+      <div style="margin-top:12px">
+        สถาบัน <b>IDektep</b><br/>
+        ระบบจัดการงานสำหรับทีมและเด็กฝึกงาน
+      </div>
+      <button id="resetDemoBtn" style="margin-top:14px;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,0.1);color:#fff;font-size:11px;font-weight:600;width:100%;transition:all .2s" onmouseover="this.style.background='rgba(255,255,255,0.2)'" onmouseout="this.style.background='rgba(255,255,255,0.1)'">
+        🔄 รีเซ็ตข้อมูลตัวอย่าง
+      </button>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <!-- DASHBOARD VIEW -->
+    <section class="view active" id="view-dashboard">
+      <div class="topbar">
+        <div>
+          <h2 class="page-title">TECH  IDEKTEP</h2>
+          <p class="page-sub">ภาพรวมงานและความคืบหน้าของทีมทั้งหมด</p>
+        </div>
+        <button class="btn btn-primary" onclick="openTaskModal()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg>
+          เพิ่มงานใหม่
+        </button>
+      </div>
+
+      <div class="stats">
+        <div class="stat accent-1">
+          <div class="stat-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>
+          </div>
+          <div class="stat-label">งานทั้งหมด</div>
+          <div class="stat-value" id="statTotal">0</div>
+          <div class="stat-meta">รวมทุกทีม</div>
+        </div>
+        <div class="stat accent-2">
+          <div class="stat-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <div class="stat-label">กำลังดำเนินการ</div>
+          <div class="stat-value" id="statProgress">0</div>
+          <div class="stat-meta">ยังไม่เสร็จ</div>
+        </div>
+        <div class="stat accent-3">
+          <div class="stat-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+          </div>
+          <div class="stat-label">เสร็จสิ้น</div>
+          <div class="stat-value" id="statDone">0</div>
+          <div class="stat-meta" id="statRate">0% completion</div>
+        </div>
+        <div class="stat accent-4">
+          <div class="stat-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 22h20L12 2zM12 9v5M12 18h.01"/></svg>
+          </div>
+          <div class="stat-label">เลยกำหนด</div>
+          <div class="stat-value" id="statOverdue">0</div>
+          <div class="stat-meta">ต้องจัดการด่วน</div>
+        </div>
+      </div>
+
+      <div class="charts">
+        <div class="card">
+          <div class="card-title">งานแต่ละทีม</div>
+          <div class="card-sub">จำนวนงานของทีมแบ่งตามสถานะ</div>
+          <div class="chart-wrap"><canvas id="teamChart"></canvas></div>
+        </div>
+        <div class="card">
+          <div class="card-title">สัดส่วนความสำคัญ</div>
+          <div class="card-sub">แบ่งตามระดับ Priority</div>
+          <div class="chart-wrap"><canvas id="priorityChart"></canvas></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">
+          <div>
+            <div class="card-title">งานที่ใกล้ครบกำหนด</div>
+            <div class="card-sub">แสดง 5 งานล่าสุดเรียงตามกำหนดเวลา</div>
+          </div>
+          <button class="btn btn-ghost btn-sm" onclick="switchView('tasks')">ดูทั้งหมด →</button>
+        </div>
+        <div class="task-list" id="upcomingList"></div>
+      </div>
+    </section>
+
+    <!-- TASKS VIEW -->
+    <section class="view" id="view-tasks">
+      <div class="topbar">
+        <div>
+          <h2 class="page-title">รายการงาน</h2>
+          <p class="page-sub">จัดการและติดตามงานที่มอบหมายให้ทีม</p>
+        </div>
+        <button class="btn btn-primary" onclick="openTaskModal()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg>
+          เพิ่มงานใหม่
+        </button>
+      </div>
+
+      <div class="card">
+        <div class="task-filters">
+          <span style="font-size:13px;color:var(--ink-soft);font-weight:700;letter-spacing:0">สถานะ:</span>
+          <button class="chip active" data-filter="status" data-value="all">ทั้งหมด</button>
+          <button class="chip" data-filter="status" data-value="todo">ยังไม่เสร็จ</button>
+          <button class="chip" data-filter="status" data-value="done">เสร็จแล้ว</button>
+          <span style="font-size:13px;color:var(--ink-soft);font-weight:700;letter-spacing:0;margin-left:12px">ความสำคัญ:</span>
+          <button class="chip active" data-filter="priority" data-value="all">ทุกระดับ</button>
+          <button class="chip" data-filter="priority" data-value="high">สูง</button>
+          <button class="chip" data-filter="priority" data-value="medium">กลาง</button>
+          <button class="chip" data-filter="priority" data-value="low">ต่ำ</button>
+        </div>
+        <div class="task-filters" id="assigneeFilters" style="margin-top:-8px">
+          <span style="font-size:13px;color:var(--ink-soft);font-weight:700;letter-spacing:0">ผู้รับมอบหมาย:</span>
+          <button class="chip active" data-filter="assignee" data-value="all">ทุกคน</button>
+        </div>
+        <div class="task-list" id="taskList"></div>
+      </div>
+    </section>
+
+    <!-- TEAMS VIEW -->
+    <section class="view" id="view-teams">
+      <div class="topbar">
+        <div>
+          <h2 class="page-title">ทีมงาน</h2>
+          <p class="page-sub">จัดการทีมและเด็กฝึกงานภายในสถาบัน</p>
+        </div>
+        <button class="btn btn-primary" onclick="openTeamModal()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg>
+          เพิ่มทีมใหม่
+        </button>
+      </div>
+      <div class="teams-grid" id="teamsGrid"></div>
+    </section>
+
+  </main>
+</div>
+
+<!-- TASK MODAL -->
+<div class="modal-backdrop" id="taskModal">
+  <div class="modal">
+    <h2>เพิ่มงานใหม่</h2>
+    <p class="sub">มอบหมายงานให้ทีมพร้อมกำหนดเวลาและความสำคัญ</p>
+
+    <div class="form-row">
+      <label>ชื่องาน</label>
+      <input type="text" id="taskTitle" placeholder="เช่น ออกแบบโปสเตอร์โครงการ..."/>
+    </div>
+    <div class="form-row">
+      <label>รายละเอียด</label>
+      <textarea id="taskDesc" placeholder="คำอธิบายเพิ่มเติม (ไม่บังคับ)"></textarea>
+    </div>
+    <div class="form-cols">
+      <div class="form-row">
+        <label>มอบหมายให้ทีม</label>
+        <select id="taskTeam"></select>
+      </div>
+      <div class="form-row">
+        <label>กำหนดเสร็จ</label>
+        <input type="date" id="taskDue"/>
+      </div>
+    </div>
+    <div class="form-cols">
+      <div class="form-row">
+        <label>ผู้มอบหมาย (Assigned by)</label>
+        <input type="text" id="taskAssigner" placeholder="เช่น พี่เอ, หัวหน้าทีม..."/>
+      </div>
+      <div class="form-row">
+        <label>ผู้รับมอบหมาย (Assignee)</label>
+        <input type="text" id="taskAssignee" placeholder="เช่น น้องบี, เด็กฝึกงาน..."/>
+      </div>
+    </div>
+    <div class="form-row">
+      <label>ระดับความสำคัญ</label>
+      <div class="priority-picker" id="priorityPicker">
+        <div class="priority-opt" data-p="low">ต่ำ</div>
+        <div class="priority-opt selected" data-p="medium">กลาง</div>
+        <div class="priority-opt" data-p="high">สูง</div>
+      </div>
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn btn-ghost" onclick="closeModal('taskModal')">ยกเลิก</button>
+      <button class="btn btn-primary" onclick="saveTask()">บันทึกงาน</button>
+    </div>
+  </div>
+</div>
+
+<!-- TEAM MODAL -->
+<div class="modal-backdrop" id="teamModal">
+  <div class="modal">
+    <h2>เพิ่มทีมใหม่</h2>
+    <p class="sub">สร้างทีมสำหรับมอบหมายงาน</p>
+
+    <div class="form-row">
+      <label>ชื่อทีม</label>
+      <input type="text" id="teamName" placeholder="เช่น Design Team, Dev Intern..."/>
+    </div>
+    <div class="form-row">
+      <label>คำอธิบาย</label>
+      <input type="text" id="teamDesc" placeholder="สั้นๆ เกี่ยวกับทีมนี้"/>
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn btn-ghost" onclick="closeModal('teamModal')">ยกเลิก</button>
+      <button class="btn btn-primary" onclick="saveTeam()">สร้างทีม</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast-host" id="toastHost"></div>
+
+<!-- Firebase + App -->
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+import {
+  getFirestore, collection, addDoc, deleteDoc, doc, updateDoc,
+  onSnapshot, query, orderBy, serverTimestamp
+} from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyDluE_5sMw...", 
+  authDomain: "idekep-tect.firebaseapp.com",
+  projectId: "idekep-tect",
+  storageBucket: "idekep-tect.firebasestorage.app",
+  messagingSenderId: "889555095989",
+  appId: "1:889555095989:web:ed326ea3671cadf3dac9fc"
+};
+
+// 3. ตรวจสอบเงื่อนไข
+const USE_FIREBASE = firebaseConfig.apiKey !== "YOUR_API_KEY";
+let db = null;
+let app = null; // ประกาศตัวแปร app ไว้ที่นี่เพื่อให้เรียกใช้ได้ทั่วถึง
+
+if (USE_FIREBASE) {
+  try {
+    app = initializeApp(firebaseConfig); // ไม่ต้องใช้ const ซ้ำ
+    db = getFirestore(app);
+    document.getElementById('fbDot').classList.add('online');
+    document.getElementById('fbLabel').textContent = 'Firebase Online';
+  } catch(e) {
+    console.error(e);
+    document.getElementById('fbLabel').textContent = 'Firebase Error - ใช้โหมด Local';
+  }
+} else {
+  document.getElementById('fbLabel').textContent = 'Local Mode (ยังไม่ตั้งค่า Firebase)';
+}
+
+/* ============================ STATE ============================ */
+let teams = [];
+let tasks = [];
+let filters = { status: 'all', priority: 'all', assignee: 'all' };
+let selectedPriority = 'medium';
+let teamChart, priorityChart;
+
+/* ============================ STORAGE LAYER ============================ */
+// Works with both Firebase and localStorage as fallback
+
+const LS_TEAMS = 'idektep_teams';
+const LS_TASKS = 'idektep_tasks';
+
+async function loadData(){
+  if (USE_FIREBASE && db) {
+    onSnapshot(query(collection(db, 'teams'), orderBy('createdAt','asc')), snap => {
+      teams = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+      renderAll();
+    });
+    onSnapshot(query(collection(db, 'tasks'), orderBy('createdAt','desc')), snap => {
+      tasks = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+      renderAll();
+    });
+  } else {
+    teams = JSON.parse(localStorage.getItem(LS_TEAMS) || '[]');
+    tasks = JSON.parse(localStorage.getItem(LS_TASKS) || '[]');
+    if (teams.length === 0) {
+      // seed with default teams
+      teams = [
+        { id: 't_fulltime', name:'Full Time', desc:'พนักงานประจำของสถาบัน', createdAt: Date.now() },
+        { id: 't_parttime', name:'Part Time', desc:'พนักงานไม่ประจำ/รายชั่วโมง', createdAt: Date.now()+1 },
+        { id: 't_student',  name:'Student',   desc:'นักเรียน/นักศึกษาฝึกงาน', createdAt: Date.now()+2 },
+        { id: 't_other',    name:'อื่นๆ',      desc:'ฟรีแลนซ์ / ที่ปรึกษา / Vendor', createdAt: Date.now()+3 },
+      ];
+      const today = new Date(); const d = n => { const x = new Date(today); x.setDate(x.getDate()+n); return x.toISOString().split('T')[0]; };
+      tasks = [
+        { id:'k1', title:'ออกแบบโปสเตอร์เปิดรับสมัคร', desc:'ขนาด A3 + Social media', teamId:'t_fulltime', priority:'high', dueDate: d(2), done:false, assigner:'พี่เอ', assignee:'น้องฟ้า', createdAt:Date.now() },
+        { id:'k2', title:'ทำ Landing page เวอร์ชันใหม่', desc:'React + Firebase', teamId:'t_student', priority:'high', dueDate: d(5), done:false, assigner:'พี่บอส', assignee:'น้องมิ้น', createdAt:Date.now()-1 },
+        { id:'k3', title:'เขียนบทความ Blog ประจำสัปดาห์', desc:'หัวข้อ AI in Education', teamId:'t_parttime', priority:'medium', dueDate: d(3), done:false, assigner:'พี่พลอย', assignee:'น้องแพรว', createdAt:Date.now()-2 },
+        { id:'k4', title:'รีวิว Pull Request ของทีม', desc:'', teamId:'t_student', priority:'low', dueDate: d(1), done:true, assigner:'พี่บอส', assignee:'น้องโอม', createdAt:Date.now()-3 },
+        { id:'k5', title:'เตรียม slide ประชุมประจำเดือน', desc:'15 สไลด์', teamId:'t_fulltime', priority:'medium', dueDate: d(-1), done:false, assigner:'พี่เอ', assignee:'น้องแนน', createdAt:Date.now()-4 },
+        { id:'k6', title:'ช่วยจัดเอกสารประจำสัปดาห์', desc:'สแกน + อัพเข้า Drive', teamId:'t_parttime', priority:'low', dueDate: d(4), done:false, assigner:'พี่แอน', assignee:'น้องจูน', createdAt:Date.now()-5 },
+        { id:'k7', title:'ประสานงานกับ Vendor ด้านการพิมพ์', desc:'ขอใบเสนอราคา + ตัวอย่างงาน', teamId:'t_other', priority:'medium', dueDate: d(6), done:false, assigner:'พี่เอ', assignee:'คุณเจมส์', createdAt:Date.now()-6 },
+      ];
+      persistLocal();
+    }
+    setTimeout(renderAll, 50);
+  }
+}
+
+function persistLocal(){
+  if (!USE_FIREBASE) {
+    localStorage.setItem(LS_TEAMS, JSON.stringify(teams));
+    localStorage.setItem(LS_TASKS, JSON.stringify(tasks));
+  }
+}
+
+async function addTeam(data){
+  if (USE_FIREBASE && db) {
+    await addDoc(collection(db, 'teams'), { ...data, createdAt: serverTimestamp() });
+  } else {
+    teams.push({ id: 't_'+Date.now(), ...data, createdAt: Date.now() });
+    persistLocal(); renderAll();
+  }
+}
+async function removeTeam(id){
+  // remove tasks of that team too
+  const related = tasks.filter(t => t.teamId === id);
+  if (USE_FIREBASE && db) {
+    for (const t of related) await deleteDoc(doc(db, 'tasks', t.id));
+    await deleteDoc(doc(db, 'teams', id));
+  } else {
+    tasks = tasks.filter(t => t.teamId !== id);
+    teams = teams.filter(t => t.id !== id);
+    persistLocal(); renderAll();
+  }
+}
+async function addTask(data){
+  if (USE_FIREBASE && db) {
+    await addDoc(collection(db, 'tasks'), { ...data, createdAt: serverTimestamp() });
+  } else {
+    tasks.unshift({ id:'k_'+Date.now(), ...data, createdAt: Date.now() });
+    persistLocal(); renderAll();
+  }
+}
+async function removeTask(id){
+  if (USE_FIREBASE && db) {
+    await deleteDoc(doc(db, 'tasks', id));
+  } else {
+    tasks = tasks.filter(t => t.id !== id);
+    persistLocal(); renderAll();
+  }
+}
+async function toggleTask(id){
+  const t = tasks.find(x => x.id === id);
+  if (!t) return;
+  const newDone = !t.done;
+  if (USE_FIREBASE && db) {
+    await updateDoc(doc(db, 'tasks', id), { done: newDone });
+  } else {
+    t.done = newDone;
+    persistLocal(); renderAll();
+  }
+}
+
+/* ============================ UI HELPERS ============================ */
+function toast(msg, type='success'){
+  const host = document.getElementById('toastHost');
+  const el = document.createElement('div');
+  el.className = 'toast '+type;
+  el.textContent = msg;
+  host.appendChild(el);
+  setTimeout(() => { el.style.opacity='0'; el.style.transform='translateX(30px)'; setTimeout(()=>el.remove(),300); }, 2800);
+}
+
+window.switchView = function(view){
+  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  document.getElementById('view-'+view).classList.add('active');
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+  document.querySelector(`.nav-item[data-view="${view}"]`)?.classList.add('active');
+};
+document.querySelectorAll('.nav-item').forEach(n => {
+  n.addEventListener('click', () => switchView(n.dataset.view));
+});
+
+window.openTaskModal = function(){
+  if (teams.length === 0) { toast('กรุณาสร้างทีมก่อนเพิ่มงาน', 'error'); switchView('teams'); return; }
+  document.getElementById('taskTitle').value='';
+  document.getElementById('taskDesc').value='';
+  document.getElementById('taskAssigner').value='';
+  document.getElementById('taskAssignee').value='';
+  const teamSel = document.getElementById('taskTeam');
+  teamSel.innerHTML = teams.map(t => `<option value="${t.id}">${escapeHtml(t.name)}</option>`).join('');
+  const today = new Date();
+  const plus3 = new Date(today); plus3.setDate(today.getDate()+3);
+  document.getElementById('taskDue').value = plus3.toISOString().split('T')[0];
+  document.getElementById('taskDue').min = today.toISOString().split('T')[0];
+  setPriority('medium');
+  document.getElementById('taskModal').classList.add('open');
+};
+window.openTeamModal = function(){
+  document.getElementById('teamName').value='';
+  document.getElementById('teamDesc').value='';
+  document.getElementById('teamModal').classList.add('open');
+};
+window.closeModal = function(id){ document.getElementById(id).classList.remove('open'); };
+
+document.querySelectorAll('.modal-backdrop').forEach(b => {
+  b.addEventListener('click', e => { if (e.target === b) b.classList.remove('open'); });
+});
+
+document.querySelectorAll('#priorityPicker .priority-opt').forEach(el => {
+  el.addEventListener('click', () => setPriority(el.dataset.p));
+});
+function setPriority(p){
+  selectedPriority = p;
+  document.querySelectorAll('#priorityPicker .priority-opt').forEach(el => {
+    el.classList.toggle('selected', el.dataset.p === p);
+  });
+}
+
+window.saveTeam = async function(){
+  const name = document.getElementById('teamName').value.trim();
+  const desc = document.getElementById('teamDesc').value.trim();
+  if (!name) { toast('กรุณาใส่ชื่อทีม','error'); return; }
+  await addTeam({ name, desc });
+  closeModal('teamModal');
+  toast('สร้างทีม "'+name+'" สำเร็จ');
+};
+window.saveTask = async function(){
+  const title = document.getElementById('taskTitle').value.trim();
+  const desc = document.getElementById('taskDesc').value.trim();
+  const teamId = document.getElementById('taskTeam').value;
+  const dueDate = document.getElementById('taskDue').value;
+  const assigner = document.getElementById('taskAssigner').value.trim();
+  const assignee = document.getElementById('taskAssignee').value.trim();
+  if (!title) { toast('กรุณาใส่ชื่องาน','error'); return; }
+  if (!dueDate) { toast('กรุณาระบุวันครบกำหนด','error'); return; }
+  if (!assignee) { toast('กรุณาระบุผู้รับมอบหมาย','error'); return; }
+  await addTask({ title, desc, teamId, dueDate, priority: selectedPriority, done: false, assigner, assignee });
+  closeModal('taskModal');
+  toast('เพิ่มงาน "'+title+'" สำเร็จ');
+};
+
+window.handleDeleteTeam = async function(id){
+  const team = teams.find(t => t.id === id);
+  const count = tasks.filter(t => t.teamId === id).length;
+  const msg = count > 0
+    ? `ลบทีม "${team.name}" จะลบงานทั้งหมด ${count} งานด้วย ดำเนินการต่อ?`
+    : `ยืนยันลบทีม "${team.name}"?`;
+  if (!confirm(msg)) return;
+  await removeTeam(id);
+  toast('ลบทีมสำเร็จ');
+};
+window.handleDeleteTask = async function(id){
+  if (!confirm('ยืนยันลบงานนี้?')) return;
+  await removeTask(id);
+  toast('ลบงานสำเร็จ');
+};
+window.handleToggleTask = async function(id){ await toggleTask(id); };
+
+window.seedDefaultTeams = async function(){
+  const defaults = [
+    { name:'Full Time', desc:'พนักงานประจำของสถาบัน' },
+    { name:'Part Time', desc:'พนักงานไม่ประจำ/รายชั่วโมง' },
+    { name:'Student',   desc:'นักเรียน/นักศึกษาฝึกงาน' },
+  ];
+  for (const t of defaults) await addTeam(t);
+  toast('สร้างทีมเริ่มต้น 3 ทีมสำเร็จ');
+};
+
+/* Filter chips */
+document.querySelectorAll('.chip').forEach(c => {
+  c.addEventListener('click', () => {
+    const f = c.dataset.filter, v = c.dataset.value;
+    filters[f] = v;
+    document.querySelectorAll(`.chip[data-filter="${f}"]`).forEach(el => el.classList.remove('active'));
+    c.classList.add('active');
+    renderTasks();
+  });
+});
+
+/* ============================ RENDERING ============================ */
+function escapeHtml(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+function teamAvatar(name){
+  const letters = name.trim().split(/\s+/).map(w => w[0]).slice(0,2).join('').toUpperCase();
+  return letters || 'T';
+}
+function teamColor(id){
+  const palette = [
+    'linear-gradient(135deg,#833AB4,#E1306C)',
+    'linear-gradient(135deg,#F77737,#FCAF45)',
+    'linear-gradient(135deg,#5B2C91,#833AB4)',
+    'linear-gradient(135deg,#E1306C,#F77737)',
+    'linear-gradient(135deg,#22A06B,#833AB4)',
+    'linear-gradient(135deg,#833AB4,#FCAF45)',
+  ];
+  let h = 0;
+  for (const c of String(id)) h = (h*31 + c.charCodeAt(0)) >>> 0;
+  return palette[h % palette.length];
+}
+
+function dayDiff(dateStr){
+  const today = new Date(); today.setHours(0,0,0,0);
+  const d = new Date(dateStr); d.setHours(0,0,0,0);
+  return Math.round((d - today)/86400000);
+}
+function formatDue(dateStr){
+  const diff = dayDiff(dateStr);
+  const d = new Date(dateStr);
+  const thDate = d.toLocaleDateString('th-TH', { day:'numeric', month:'short' });
+  if (diff < 0) return { text:`เลย ${Math.abs(diff)} วัน • ${thDate}`, cls:'overdue' };
+  if (diff === 0) return { text:`วันนี้ • ${thDate}`, cls:'soon' };
+  if (diff === 1) return { text:`พรุ่งนี้ • ${thDate}`, cls:'soon' };
+  if (diff <= 3) return { text:`อีก ${diff} วัน • ${thDate}`, cls:'soon' };
+  return { text:`อีก ${diff} วัน • ${thDate}`, cls:'' };
+}
+
+function renderStats(){
+  const total = tasks.length;
+  const done = tasks.filter(t => t.done).length;
+  const progress = total - done;
+  const overdue = tasks.filter(t => !t.done && dayDiff(t.dueDate) < 0).length;
+  const rate = total ? Math.round(done/total*100) : 0;
+  document.getElementById('statTotal').textContent = total;
+  document.getElementById('statProgress').textContent = progress;
+  document.getElementById('statDone').textContent = done;
+  document.getElementById('statOverdue').textContent = overdue;
+  document.getElementById('statRate').textContent = rate + '% completion';
+}
+
+function renderTeams(){
+  const grid = document.getElementById('teamsGrid');
+  if (teams.length === 0) {
+    grid.innerHTML = `
+      <div class="card" style="grid-column:1/-1">
+        <div class="empty">
+          <h3>ยังไม่มีทีม</h3>
+          <p>เริ่มต้นด้วยการสร้างทีมพื้นฐาน หรือสร้างทีมของคุณเอง</p>
+          <div style="display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap">
+            <button class="btn btn-primary" onclick="seedDefaultTeams()">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg>
+              สร้างทีมเริ่มต้น (Full Time / Part Time / Student)
+            </button>
+            <button class="btn btn-ghost" onclick="openTeamModal()">สร้างทีมเอง</button>
+          </div>
+        </div>
+      </div>`;
+    return;
+  }
+  grid.innerHTML = teams.map(t => {
+    const teamTasks = tasks.filter(x => x.teamId === t.id);
+    const done = teamTasks.filter(x => x.done).length;
+    const pending = teamTasks.length - done;
+    return `
+    <div class="team-card">
+      <button class="team-delete" onclick="handleDeleteTeam('${t.id}')" title="ลบทีม">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2M19 6l-1 14a2 2 0 01-2 2H8a2 2 0 01-2-2L5 6"/></svg>
+      </button>
+      <div class="team-head">
+        <div class="team-avatar" style="background:${teamColor(t.id)}">${teamAvatar(t.name)}</div>
+        <div>
+          <div class="team-name">${escapeHtml(t.name)}</div>
+          <div class="team-meta">${escapeHtml(t.desc || 'ไม่มีคำอธิบาย')}</div>
+        </div>
+      </div>
+      <div class="team-stats">
+        <div class="team-stat"><b>${teamTasks.length}</b><span>งานทั้งหมด</span></div>
+        <div class="team-stat"><b>${pending}</b><span>กำลังทำ</span></div>
+        <div class="team-stat"><b>${done}</b><span>เสร็จแล้ว</span></div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function taskTemplate(t){
+  const team = teams.find(x => x.id === t.teamId);
+  const due = formatDue(t.dueDate);
+  const pLabel = { high:'สูง', medium:'กลาง', low:'ต่ำ' }[t.priority];
+  const assigner = t.assigner || '';
+  const assignee = t.assignee || 'ยังไม่ระบุ';
+  const peopleHtml = `
+    <div class="task-people">
+      ${assigner ? `
+        <span class="person-pill assigner" title="ผู้มอบหมาย">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.5 3-6 7-6s7 2.5 7 6"/></svg>
+          ${escapeHtml(assigner)}
+        </span>
+        <span class="person-arrow">→</span>
+      ` : ''}
+      <span class="person-pill" title="ผู้รับมอบหมาย">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.5 3-6 7-6s7 2.5 7 6"/></svg>
+        ${escapeHtml(assignee)}
+      </span>
+    </div>
+  `;
+  return `
+  <div class="task priority-${t.priority} ${t.done?'done':''}">
+    <button class="task-check ${t.done?'checked':''}" onclick="handleToggleTask('${t.id}')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg>
+    </button>
+    <div class="task-body">
+      <div class="task-title">${escapeHtml(t.title)}</div>
+      <div class="task-desc">${escapeHtml(t.desc || 'ไม่มีรายละเอียดเพิ่มเติม')}</div>
+      ${peopleHtml}
+    </div>
+    <span class="badge badge-team">${escapeHtml(team ? team.name : 'ไม่มีทีม')}</span>
+    <span class="badge badge-priority-${t.priority}">● ${pLabel}</span>
+    <span class="task-date ${due.cls}">${due.text}</span>
+    <button class="task-del" onclick="handleDeleteTask('${t.id}')" title="ลบงาน">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2M19 6l-1 14a2 2 0 01-2 2H8a2 2 0 01-2-2L5 6"/></svg>
+    </button>
+  </div>`;
+}
+
+function renderAssigneeFilters(){
+  const host = document.getElementById('assigneeFilters');
+  const assignees = [...new Set(tasks.map(t => t.assignee).filter(Boolean))].sort();
+  // keep the label and "all" button, remove rest
+  const label = host.querySelector('span');
+  const allBtn = host.querySelector('.chip[data-value="all"]');
+  host.innerHTML = '';
+  host.appendChild(label);
+  host.appendChild(allBtn);
+  assignees.forEach(name => {
+    const c = document.createElement('button');
+    c.className = 'chip';
+    c.dataset.filter = 'assignee';
+    c.dataset.value = name;
+    if (filters.assignee === name) c.classList.add('active');
+    c.textContent = name;
+    c.addEventListener('click', () => {
+      filters.assignee = name;
+      document.querySelectorAll('.chip[data-filter="assignee"]').forEach(el => el.classList.remove('active'));
+      c.classList.add('active');
+      renderTasks();
+    });
+    host.appendChild(c);
+  });
+  // re-bind "all" button (it was moved, listener still works since we didn't clone)
+}
+
+function renderTasks(){
+  const list = document.getElementById('taskList');
+  let filtered = tasks.slice();
+  if (filters.status === 'todo') filtered = filtered.filter(t => !t.done);
+  else if (filters.status === 'done') filtered = filtered.filter(t => t.done);
+  if (filters.priority !== 'all') filtered = filtered.filter(t => t.priority === filters.priority);
+  if (filters.assignee !== 'all') filtered = filtered.filter(t => t.assignee === filters.assignee);
+
+  // sort: undone first, then by due date
+  filtered.sort((a,b) => {
+    if (a.done !== b.done) return a.done ? 1 : -1;
+    return new Date(a.dueDate) - new Date(b.dueDate);
+  });
+
+  if (filtered.length === 0) {
+    list.innerHTML = `<div class="empty"><h3>ไม่มีงานที่ตรงเงื่อนไข</h3><p>ลองเปลี่ยนตัวกรอง หรือเพิ่มงานใหม่</p></div>`;
+    return;
+  }
+  list.innerHTML = filtered.map(taskTemplate).join('');
+}
+
+function renderUpcoming(){
+  const list = document.getElementById('upcomingList');
+  const upcoming = tasks.filter(t => !t.done)
+    .sort((a,b) => new Date(a.dueDate) - new Date(b.dueDate))
+    .slice(0,5);
+  if (upcoming.length === 0) {
+    list.innerHTML = `<div class="empty"><h3>ไม่มีงานค้าง 🎉</h3><p>ทุกงานเสร็จสิ้น หรือยังไม่มีงานในระบบ</p></div>`;
+    return;
+  }
+  list.innerHTML = upcoming.map(taskTemplate).join('');
+}
+
+function renderCharts(){
+  const ctx1 = document.getElementById('teamChart');
+  const ctx2 = document.getElementById('priorityChart');
+
+  const labels = teams.map(t => t.name);
+  const doneData = teams.map(t => tasks.filter(x => x.teamId === t.id && x.done).length);
+  const pendingData = teams.map(t => tasks.filter(x => x.teamId === t.id && !x.done).length);
+
+  if (teamChart) teamChart.destroy();
+  teamChart = new Chart(ctx1, {
+    type:'bar',
+    data:{
+      labels,
+      datasets:[
+        {
+          label:'กำลังทำ', data: pendingData,
+          backgroundColor:'rgba(131,58,180,0.85)',
+          borderRadius:{topLeft:8,topRight:8,bottomLeft:0,bottomRight:0},
+          borderSkipped:false, barThickness: 28,
+        },
+        {
+          label:'เสร็จแล้ว', data: doneData,
+          backgroundColor:'rgba(225,48,108,0.85)',
+          borderRadius:{topLeft:8,topRight:8,bottomLeft:0,bottomRight:0},
+          borderSkipped:false, barThickness: 28,
+        }
+      ]
+    },
+    options:{
+      responsive:true, maintainAspectRatio:false,
+      plugins:{
+        legend:{ position:'bottom', labels:{ usePointStyle:true, pointStyle:'circle', font:{ family:'Plus Jakarta Sans', size:12, weight:'600'}, color:'#2A1B3D' } },
+        tooltip:{ backgroundColor:'#2A1B3D', padding:12, cornerRadius:10, titleFont:{family:'Plus Jakarta Sans'}, bodyFont:{family:'Plus Jakarta Sans'} }
+      },
+      scales:{
+        x:{ stacked:true, grid:{display:false}, ticks:{ font:{family:'Plus Jakarta Sans', weight:'600'}, color:'#6B5B7E'} },
+        y:{ stacked:true, grid:{color:'#EADFF5', drawBorder:false}, ticks:{ precision:0, font:{family:'Plus Jakarta Sans'}, color:'#6B5B7E'} }
+      }
+    }
+  });
+
+  const pHigh = tasks.filter(t => t.priority==='high').length;
+  const pMed = tasks.filter(t => t.priority==='medium').length;
+  const pLow = tasks.filter(t => t.priority==='low').length;
+
+  if (priorityChart) priorityChart.destroy();
+  priorityChart = new Chart(ctx2, {
+    type:'doughnut',
+    data:{
+      labels:['สูง','กลาง','ต่ำ'],
+      datasets:[{
+        data:[pHigh,pMed,pLow],
+        backgroundColor:['#E1306C','#F77737','#22A06B'],
+        borderColor:'#fff', borderWidth:4, hoverOffset:8,
+      }]
+    },
+    options:{
+      responsive:true, maintainAspectRatio:false,
+      cutout:'65%',
+      plugins:{
+        legend:{ position:'bottom', labels:{ usePointStyle:true, pointStyle:'circle', font:{ family:'Plus Jakarta Sans', size:12, weight:'600'}, color:'#2A1B3D', padding:14 } },
+        tooltip:{ backgroundColor:'#2A1B3D', padding:12, cornerRadius:10 }
+      }
+    }
+  });
+}
+
+function renderAll(){
+  renderStats();
+  renderTeams();
+  renderAssigneeFilters();
+  renderTasks();
+  renderUpcoming();
+  renderCharts();
+}
+
+/* ============================ KICKOFF ============================ */
+loadData();
+
+// Reset demo data button
+document.getElementById('resetDemoBtn')?.addEventListener('click', () => {
+  if (USE_FIREBASE) {
+    toast('ในโหมด Firebase กรุณาลบข้อมูลจาก Firestore Console','error');
+    return;
+  }
+  if (!confirm('รีเซ็ตข้อมูลทั้งหมดและโหลดข้อมูลตัวอย่างใหม่?\n(ข้อมูลเดิมจะหายทั้งหมด)')) return;
+  localStorage.removeItem(LS_TEAMS);
+  localStorage.removeItem(LS_TASKS);
+  teams = []; tasks = [];
+  loadData();
+  toast('รีเซ็ตข้อมูลสำเร็จ');
+});
+
+</script>
+</body>
+</html>
